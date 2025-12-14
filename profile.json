@@ -1,0 +1,48 @@
+{
+  "name": "Abdullah Al Mamun Apu",
+  "target_titles": [
+    "Frontend Developer",
+    "Full Stack Developer",
+    "Software Engineer",
+    "React Developer",
+    "TypeScript Developer"
+  ],
+  "must_have_skills": [
+    "React",
+    "TypeScript"
+  ],
+  "skills": [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "JavaScript",
+    "Node.js",
+    "REST APIs",
+    "SQL",
+    "PostgreSQL",
+    "Python",
+    "FastAPI",
+    "Git",
+    "AWS",
+    "HTML",
+    "CSS",
+    "Tailwind CSS"
+  ],
+  "experience_summary": "3+ years building web apps in React/TypeScript, REST APIs, Agile teams. Built AI projects using FastAPI + RAG.",
+  "location_preferences": [
+    "Toronto",
+    "Remote",
+    "Hybrid"
+  ],
+  "exclude_keywords": [
+    "Senior",
+    "Staff",
+    "Principal",
+    "Lead",
+    "Manager"
+  ],
+  "years_experience": 3,
+  "salary_min": null,
+  "remote_only": false
+}
+
